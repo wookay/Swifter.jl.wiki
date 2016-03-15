@@ -1,7 +1,7 @@
 Ideas to be implemented
 
 ```julia
-simulator = App("http://localhost:8000")
+simulator = App("http://localhost:8080")
 vc = initial(simulator)
 
 @query vc.view.alpha = 0.5
