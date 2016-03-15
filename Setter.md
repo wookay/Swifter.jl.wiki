@@ -11,6 +11,3 @@ vc = initial(simulator)
 @query vc.label.backgroundColor = UIColor.yellowColor()
 @query vc.label.frame = "{{10, 50}, {300, 200}}"
 ```
-
-
-* transform
