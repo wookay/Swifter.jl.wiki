@@ -1,5 +1,4 @@
-Ideas to be implemented
-
+# Done
 ```julia
 simulator = App("http://localhost:8080")
 vc = initial(simulator)
@@ -10,4 +9,10 @@ vc = initial(simulator)
 @query vc.label.text = "hello"
 @query vc.label.backgroundColor = UIColor.yellowColor()
 @query vc.label.frame = "{{10, 50}, {300, 200}}"
+```
+
+
+# Ideas to be implemented
+```
+@query vc.label.font = UIFont(name: "Helvetica", size: 20)
 ```
