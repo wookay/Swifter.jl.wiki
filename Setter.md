@@ -19,3 +19,8 @@ vc = initial(simulator)
 text = "hello"
 @query vc.label.text = text
 ```
+
+```
+swifter> vc.label.text
+swifter> vc.label.text = text
+```
