@@ -12,7 +12,10 @@ vc = initial(simulator)
 ```
 
 
-# Ideas to be implemented
-```
+# Ideas to be implemented (0.0.2)
+```julia
 @query vc.label.font = UIFont(name: "Helvetica", size: 20)
+
+text = "hello"
+@query vc.label.text = text
 ```
