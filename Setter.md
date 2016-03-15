@@ -8,7 +8,7 @@ vc = initial(simulator)
 
 @query vc.label.text = "hello"
 @query vc.label.backgroundColor = UIColor.yellowColor()
-@query vc.label.frame = "{{10, 50}, {300, 200}}"
+@query vc.label.frame = "{{10, 100}, {300, 200}}"
 ```
 
 
