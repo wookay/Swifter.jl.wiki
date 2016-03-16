@@ -16,7 +16,7 @@ swifter> vc.label.text = "hello"
 ```
 
 
-# Ideas to be implemented (0.0.2)
+# Ideas to be implemented (0.0.3)
 ```julia
 text = "hello"
 @query vc.label.text = text
