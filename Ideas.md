@@ -1,4 +1,14 @@
-# Done
+# Ideas to be implemented (0.0.3)
+* Documentation
+ - initial
+ - @query
+```julia
+text = "hello"
+@query vc.label.text = text
+```
+
+
+# Done v0.0.2
 ```julia
 simulator = App("http://localhost:8080")
 vc = initial(simulator)
@@ -13,14 +23,4 @@ vc = initial(simulator)
 @query vc.label.font = UIFont(name: "Helvetica", size: 20)
 
 swifter> vc.label.text = "hello"
-```
-
-
-# Ideas to be implemented (0.0.3)
-* Documentation
- - initial
- - @query
-```julia
-text = "hello"
-@query vc.label.text = text
 ```
