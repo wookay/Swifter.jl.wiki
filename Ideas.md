@@ -1,4 +1,4 @@
-# Ideas to be implemented (0.0.3)
+# Ideas to be implemented (v0.0.3)
 * Documentation
  - initial
  - @query
