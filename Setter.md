@@ -11,6 +11,8 @@ vc = initial(simulator)
 @query vc.label.frame = "{{10, 150}, {300, 200}}"
 @query vc.label.frame = CGRectMake(10, 250, 300, 200)
 @query vc.label.font = UIFont(name: "Helvetica", size: 20)
+
+swifter> vc.label.text = "hello"
 ```
 
 
@@ -18,9 +20,4 @@ vc = initial(simulator)
 ```julia
 text = "hello"
 @query vc.label.text = text
-```
-
-```
-swifter> vc.label.text
-swifter> vc.label.text = text
 ```
