@@ -1,7 +1,13 @@
 # PkgDev
 http://docs.julialang.org/en/latest/manual/packages/
 
+```
+julia> PkgDev.tag("Swifter")
+INFO: Tagging Swifter v0.0.2
+INFO: Committing METADATA for Swifter
 
+julia> PkgDev.publish()
+```
 
 # pod
 ```
