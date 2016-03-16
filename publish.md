@@ -9,6 +9,14 @@ INFO: Committing METADATA for Swifter
 julia> PkgDev.publish()
 ```
 
+
+```
+git tag
+git tag -a v0.0.2 -m "v0.0.2"
+git tag -d v0.0.2
+git push origin :refs/tags/v0.0.2
+```
+
 # pod
 ```
 pod spec lint --verbose AppConsole.podspec
