@@ -24,3 +24,7 @@ vc = initial(simulator)
 
 swifter> vc.label.text = "hello"
 ```
+
+```
+UIImage(named: "sample.png")
+```
