@@ -13,6 +13,7 @@ font = UIFont(name: "Helvetica", size: 20)
 @query vc.label.font = font
 ```
 
+ * https://www.iterm2.com/images.html
 ```
 UIImage(named: "sample.png")
 ```
