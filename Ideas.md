@@ -9,7 +9,7 @@ text = "hello"
 frame = CGRectMake(10, 250, 300, 200)
 @query vc.label.frame = frame
 
-font = UIFont(name: "Helvetica", size: 20)
+font = UIFont("name"=>"Helvetica", "size"=>20)
 @query vc.label.font = font
 ```
 
