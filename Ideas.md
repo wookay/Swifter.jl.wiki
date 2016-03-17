@@ -7,6 +7,11 @@ text = "hello"
 @query vc.label.text = text
 ```
 
+```
+UIImage(named: "sample.png")
+```
+
+
 
 # Done v0.0.2
 ```julia
@@ -23,8 +28,4 @@ vc = initial(simulator)
 @query vc.label.font = UIFont(name: "Helvetica", size: 20)
 
 swifter> vc.label.text = "hello"
-```
-
-```
-UIImage(named: "sample.png")
 ```
