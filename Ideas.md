@@ -2,6 +2,8 @@
 * Documentation
  - initial
  - @query
+ - autocomplete
+
 ```julia
 text = "hello"
 @query vc.label.text = text
