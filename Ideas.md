@@ -15,7 +15,7 @@ font = UIFont(name="Helvetica", size=20)
 
  * https://www.iterm2.com/images.html
 ```
-UIImage(named: "sample.png")
+@query UIImage(named: "sample.png")
 ```
 
 
