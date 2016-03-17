@@ -33,5 +33,5 @@ vc = initial(simulator)
 @query vc.label.frame = CGRectMake(10, 250, 300, 200)
 @query vc.label.font = UIFont(name: "Helvetica", size: 20)
 
-swifter> vc.label.text = "hello"
+Swifter> vc.label.text = "hello"
 ```
