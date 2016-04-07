@@ -3,6 +3,9 @@
 REPL and Debugger
 https://swift.org/lldb/
 
+Chisel is a collection of LLDB commands to assist debugging iOS apps.
+https://github.com/facebook/chisel
+
 Recording UI Tests
 https://developer.apple.com/library/ios/documentation/ToolsLanguages/Conceptual/Xcode_Overview/RecordingUITests.html
 
