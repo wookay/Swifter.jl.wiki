@@ -3,3 +3,6 @@ https://github.com/JuliaLang/METADATA.jl/pull/4769
 
 Tag Swifter v0.0.2 #4799
 https://github.com/JuliaLang/METADATA.jl/pull/4799
+
+Tag Swifter v0.0.3 #4912
+https://github.com/JuliaLang/METADATA.jl/pull/4912
