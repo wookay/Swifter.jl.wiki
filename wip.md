@@ -6,3 +6,4 @@ Swifter.jl 0.0.5
 === future
 - [ ] refactoring (function, variable names)
 - [ ] documentation
+- [ ] tab autocomplete
