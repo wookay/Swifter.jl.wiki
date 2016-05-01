@@ -1,4 +1,4 @@
-Swifter.jl 0.5
+Swifter.jl 0.0.5
 - [x] query among devices
 - [ ] update readme
 
