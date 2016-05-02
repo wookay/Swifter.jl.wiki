@@ -1,4 +1,6 @@
-# Ideas to be implemented (v0.0.3)
+# Ideas
+* jupyter <-> app
+
 * Documentation
  - initial
  - @query
@@ -8,11 +10,10 @@
 text = "hello"
 @query vc.label.text = text
 
-frame = CGRectMake(10, 250, 300, 200)
+@query frame = CGRectMake(10, 250, 300, 200)
 @query vc.label.frame = frame
 
-font = UIFont(name="Helvetica", size=20)
-@query vc.label.font = font
+@query vc.label.font = UIFont(name="Helvetica", size=20)
 ```
 
  * https://www.iterm2.com/images.html
