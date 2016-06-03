@@ -1,10 +1,12 @@
 # Ideas
+* support AbstractTrees.jl : https://github.com/Keno/AbstractTrees.jl (julia 0.5)
+* autocomplete
+
 * jupyter <-> app
 
 * Documentation
  - initial
  - @query
- - autocomplete
 
 ```julia
 text = "hello"
