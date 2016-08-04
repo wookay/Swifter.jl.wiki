@@ -9,7 +9,8 @@ is_apple, is_windows
 v0.7.19
 @static
 
-
+v0.7.15
+import Compat: String
 
 ===============
 
